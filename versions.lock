@@ -120,19 +120,19 @@ com.palantir.gradle.plugintesting:gradle-plugin-testing-junit:0.81.0 (1 constrai
 
 com.palantir.gradle.plugintesting:plugin-testing-core:0.81.0 (2 constraints: 121f7a8d)
 
-com.palantir.safe-logging:logger:3.21.0 (1 constraints: ce0c0c16)
+com.palantir.safe-logging:logger:3.22.0 (1 constraints: cf0c0f16)
 
-com.palantir.safe-logging:logger-slf4j:3.21.0 (1 constraints: 310e8e50)
+com.palantir.safe-logging:logger-slf4j:3.22.0 (1 constraints: 320e9150)
 
-com.palantir.safe-logging:logger-spi:3.21.0 (2 constraints: 711e42b0)
+com.palantir.safe-logging:logger-spi:3.22.0 (2 constraints: 731e78b0)
 
-com.palantir.safe-logging:preconditions:3.22.0 (2 constraints: 8e1d2826)
+com.palantir.safe-logging:preconditions:3.22.0 (2 constraints: 8f1d5a26)
 
-com.palantir.safe-logging:safe-logging:3.22.0 (6 constraints: d151a681)
+com.palantir.safe-logging:safe-logging:3.22.0 (6 constraints: d4511883)
 
-com.palantir.tracing:tracing:6.43.0 (1 constraints: 3f055c3b)
+com.palantir.tracing:tracing:6.44.0 (1 constraints: 40055f3b)
 
-com.palantir.tracing:tracing-api:6.43.0 (1 constraints: d50c2c16)
+com.palantir.tracing:tracing-api:6.44.0 (1 constraints: d60c2f16)
 
 com.palantir.tritium:tritium-registry:0.145.0 (1 constraints: 6c05a740)
 
