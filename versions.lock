@@ -134,7 +134,7 @@ com.palantir.tracing:tracing:6.44.0 (1 constraints: 40055f3b)
 
 com.palantir.tracing:tracing-api:6.44.0 (1 constraints: d60c2f16)
 
-com.palantir.tritium:tritium-registry:0.145.0 (1 constraints: 6c05a740)
+com.palantir.tritium:tritium-registry:0.146.0 (1 constraints: 6d05aa40)
 
 com.perforce:p4java:2015.2.1365273 (1 constraints: b7117b2f)
 
